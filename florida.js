@@ -82,7 +82,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#97B693",
 			"url": "https://jsmaps.io/",
-			"text": "<h1>Miami-Dade</h1><p>Luther Services Florida, Inc., Miami Bridge, Central Shelter<br/>2810 NW S River Dr, Miami, FL 33125<br/>Shelter Phone Number: 305-635-8953<br/><br/>Luther Services Florida, Inc., Miami Bridge, Homestead Shelter<br/>326 NW 3rd Ave, Homestead, FL 33030<br/>Shelter Phone Number: 305-246-8956<br/><br/>Center for Family & Child Enrichment, Inc.<br/>1825 NW 167th St, Miami Gardens, FL 33056<br/>Shelter Phone Number: 305-624-7450</p>",
+			"text": "<h1>Miami-Dade</h1><p>Luther Services Florida, Inc., Miami Bridge, Central Shelter<br/>2810 NW S River Dr, Miami, FL 33125<br/>Shelter Phone Number: 305-635-8953<br/><br/>Luther Services Florida, Inc., Miami Bridge, Homestead Shelter<br/>326 NW 3rd Ave, Homestead, FL 33030<br/>Shelter Phone Number: 305-246-8956</p>",
 			"path": "M684.2,600.6 L685.7,592.7 L687.0,592.3 L686.3,595.9 Z M689.4,572.7 L687.8,573.3 L687.0,569.7 L689.5,566.8 Z M637.8,628.8 L637.7,629.1 L637.3,629.4 L633.8,627.6 L635.3,629.8 L634.9,629.8 L634.8,629.8 L634.8,629.8 L634.4,629.8 L633.8,629.6 L632.9,628.2 L632.3,628.5 L632.3,628.5 L632.3,628.5 L631.4,629.0 L631.3,629.2 L631.2,629.7 L629.2,627.7 L628.7,629.2 L628.6,629.4 L629.1,626.4 L627.5,627.3 L625.3,626.9 L624.7,626.6 L624.4,626.5 L623.3,625.4 L623.0,625.6 L622.4,606.7 L621.4,606.7 L621.0,560.2 L620.8,549.3 L620.8,541.8 L639.2,541.7 L639.2,544.0 L676.0,543.6 L675.9,542.1 L692.8,541.4 L692.1,562.5 L692.0,553.4 L690.8,549.3 L687.4,553.8 L685.7,560.4 L685.7,564.9 L680.4,568.4 L678.1,576.5 L675.3,579.3 L675.0,586.5 L672.1,592.5 L673.7,598.3 L672.3,601.7 L674.9,605.4 L667.2,613.5 L664.5,619.7 L662.9,619.0 L662.0,619.4 L660.5,619.2 L658.1,620.8 L657.8,620.8 L657.7,621.2 L657.4,621.5 L657.8,621.5 L657.8,622.0 L658.4,622.5 L657.9,622.9 L657.8,622.9 L657.8,622.9 L657.7,623.0 L657.3,622.5 L657.5,622.8 L657.6,623.0 L657.3,623.2 L655.5,621.3 L654.9,621.6 L656.1,618.6 L649.5,619.4 L647.3,624.5 L647.2,623.5 L646.3,623.7 L645.7,623.9 L645.6,623.8 L645.5,623.9 L645.0,624.0 L644.9,624.0 L644.8,624.1 L642.8,624.5 L642.4,625.4 L641.8,626.5 L642.7,626.4 L642.9,627.2 L642.6,627.6 L642.1,627.1 L640.5,627.4 L640.3,627.2 L640.1,627.3 L638.8,627.3 L638.4,628.4 L638.0,628.8 Z M680.7,608.0 L681.0,608.1 L680.9,608.3 L680.8,608.1 Z M677.8,608.0 L678.9,607.3 L679.1,607.4 Z"
 		},
 		{
@@ -147,7 +147,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#97B693",
 			"url": "https://jsmaps.io/",
-			"text": "<h1>St. Lucie</h1><p>Children's Home Society, WaveCREST<br/>4520 Selvitz Rd, Fort Pierce, FL 34981<br/>Shelter Phone Number: 772-460-9752<br/><br/>Prevention Central<br/>S Jenkins Rd, Fort Pierce, FL 34981<br/>Phone: 561-833-1461 </p>",
+			"text": "<h1>St. Lucie</h1><p>Children's Home Society, WaveCREST<br/>4520 Selvitz Rd, Fort Pierce, FL 34981<br/>Shelter Phone Number: 772-460-9752<br/><br/>Prevention Central<br/>129 N. 5th Street, Fort Pierce, FL 34950<br/>Phone: 561-833-1461 </p>",
 			"path": "M668.0,374.8 L669.0,379.3 L680.4,405.7 L675.1,405.7 L675.1,409.0 L672.3,408.0 L675.1,411.3 L675.1,411.8 L638.1,412.2 L638.0,402.9 L637.5,375.0 L642.7,375.0 Z M671.6,374.7 L683.6,405.6 L683.1,405.6 L682.3,405.7 L676.4,393.2 L674.4,390.1 L670.1,374.8 L671.1,374.8 Z"
 		},
 		{
@@ -264,7 +264,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#97B693",
 			"url": "https://jsmaps.io/",
-			"text": "<h1>Orange</h1><p>Orange County Youth & Family Services<br/>1800 E Michigan St, Orlando, FL 32806<br/>Shelter Phone Number: 407-836-7626<br/><br/>Thaise Educational & Exposure Tours, Inc.<br/>927 S Goldwyn Ave, Orlando, FL 32805<br/>Shelter Phone Number: 407-674-7911<br/><br/>Nehemiah Educational & Economic Development<br/>611 Wymore Rd, Winter Park, FL 32789<br/>Shelter Phone Number: 407-622-6200<br/>Community Counseling Phone Number: 407-622-6200</p>",
+			"text": "<h1>Orange</h1><p>Orange County Youth & Family Services<br/>1800 E Michigan St, Orlando, FL 32806<br/>Shelter Phone Number: 407-836-7626<br/><br/>Nehemiah Educational & Economic Development<br/>611 Wymore Rd, Winter Park, FL 32789<br/>Shelter Phone Number: 407-622-6200<br/>Community Counseling Phone Number: 407-622-6200</p>",
 			"path": "M607.7,264.1 L611.7,266.0 L612.5,272.0 L617.7,275.5 L618.7,278.9 L616.4,279.4 L617.1,288.0 L619.5,292.0 L595.0,292.1 L545.4,292.5 L545.1,248.2 L546.2,246.2 L567.8,246.2 L567.1,251.2 L563.7,253.8 L563.7,261.5 L575.9,261.5 L576.0,264.6 Z"
 		},
 		{
@@ -394,7 +394,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#97B693",
 			"url": "https://jsmaps.io/",
-			"text": "<h1>Pinellas</h1><p>Family Resources, Inc. SafePlace2B, Clearwater<br/>1615 Union St, Clearwater, FL 33755<br/>Shelter Phone Number: 727-298-1606<br/>Community Counseling Phone Number : 727-298-3900<br/><br/>Family Resources, Inc. SafePlace2B, St. Pete<br/>3821 5th Ave N, St. Petersburg, FL 33713<br/>Shelter Phone Number: 727-893-1893<br/>Community Counseling Phone Number: 727-552-1010<br/><br/>Thaise Educational & Exposure Tours, Inc.<br/>1111 18th Ave S, St. Petersburg, FL 33705<br/>Community Counseling Phone Number: 727-821-7951<br/><br/>Bethel Community Foundation<br/>2901 54th Ave S, St. Petersburg, FL 33712<br/>Community Counseling Phone Number: 727-866-2747</p>",
+			"text": "<h1>Pinellas</h1><p>Family Resources, Inc. SafePlace2B, Clearwater<br/>1615 Union St, Clearwater, FL 33755<br/>Shelter Phone Number: 727-298-1606<br/>Community Counseling Phone Number : 727-298-3900<br/><br/>Family Resources, Inc. SafePlace2B, St. Pete<br/>3821 5th Ave N, St. Petersburg, FL 33713<br/>Shelter Phone Number: 727-893-1893<br/>Community Counseling Phone Number: 727-552-1010</p>",
 			"path": "M452.5,310.7 L452.7,323.0 L452.7,327.2 L452.5,328.7 L448.7,325.0 L449.8,329.1 L448.7,332.0 L452.6,332.3 L452.6,332.5 L452.6,332.7 L446.0,336.5 L456.7,341.5 L460.1,341.1 L460.2,341.3 L460.2,341.5 L456.9,343.4 L457.5,346.9 L454.3,355.3 L453.5,360.5 L449.1,360.5 L448.8,356.8 L445.7,355.8 L442.4,351.3 L437.0,346.6 L437.3,349.5 L442.9,355.6 L446.0,363.5 L443.7,362.7 L441.4,355.1 L435.7,349.4 L433.2,340.5 L435.5,335.7 L435.1,340.9 L438.3,332.4 L441.6,317.7 L439.7,310.7 L440.1,310.7 Z"
 		},
 		{
@@ -407,7 +407,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#97B693",
 			"url": "https://jsmaps.io/",
-			"text": "<h1>Hillsborough</h1><p>Hillsborough County Children's Services, Lake Magdalene<br/>3191 Clay Mangum Ln, Tampa, FL 33618<br/>Shelter Phone Number: 813-264-3807<br/>Community Counseling Phone Number: 813-264-3807<br/><br/>Tampa Housing Authority<br/>5301 W Cypress St, Tampa, FL 33607<br/>Shelter Phone Number: 813-341-9101, ext. 2201<br/><br/>Youth Advocate Program<br/>2115 N 22nd St, Tampa, FL 33605</p>",
+			"text": "<h1>Hillsborough</h1><p>Hillsborough County Children's Services, Lake Magdalene<br/>3191 Clay Mangum Ln, Tampa, FL 33618<br/>Shelter Phone Number: 813-264-3807<br/>Community Counseling Phone Number: 813-264-3807<br/><br/>Youth Advocate Program<br/>2115 N 22nd St, Tampa, FL 33605<br/>Phone Number: 813-712-9695</p>",
 			"path": "M452.7,327.2 L452.7,323.0 L452.5,310.7 L473.4,311.0 L503.5,311.0 L508.1,311.0 L508.3,366.4 L486.8,366.4 L462.0,366.4 L467.7,360.6 L469.7,356.9 L476.0,350.6 L476.6,346.6 L473.9,337.8 L471.1,336.4 L467.9,340.4 L468.1,347.9 L464.0,347.5 L462.8,345.5 L463.3,337.8 L461.0,333.7 L455.7,333.1 L457.6,330.8 Z M460.1,341.1 L460.7,341.0 L460.2,341.5 L460.2,341.3 Z M452.6,332.3 L453.0,332.3 L452.6,332.7 L452.6,332.5 Z"
 		},
 		{
@@ -537,7 +537,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#97B693",
 			"url": "https://jsmaps.io/",
-			"text": "<h1>Broward</h1><p>Lutheran Services of Florida, Inc. Lippman Youth Shelter<br/>221 NW 43rd Ct, Oakland Park, FL 33309<br/>Shelter Phone Number: 954-568-2801<br/><br/>Community Counseling Phone Number: 954-486-4222<br/>Prevention Central<br/>1100 W Sunrise Blvd, Fort Lauderdale, FL 33311<br/>954-763-5010</p>",
+			"text": "<h1>Broward</h1><p>Lutheran Services of Florida, Inc. Lippman Youth Shelter<br/>221 NW 43rd Ct, Oakland Park, FL 33309<br/>Shelter Phone Number: 954-568-2801<br/><br/>Community Counseling Phone Number: 954-486-4222<br/><br/>Prevention Central<br/>1100 W Sunrise Blvd, Fort Lauderdale, FL 33311<br/>954-763-5010</p>",
 			"path": "M620.3,526.4 L619.9,512.3 L619.9,512.3 L619.8,508.1 L619.7,504.4 L675.3,503.8 L675.2,501.5 L684.1,504.3 L694.0,504.2 L696.2,504.9 L694.0,524.0 L691.6,528.4 L693.2,531.5 L692.8,541.4 L675.9,542.1 L676.0,543.6 L639.2,544.0 L639.2,541.7 L620.8,541.8 Z"
 		},
 		{
@@ -719,7 +719,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#97B693",
 			"url": "https://jsmaps.io/",
-			"text": "<h1>Seminole</h1><p>Boys Town Central Florida, Inc.<br/>975 Oklahoma St, Oviedo, FL 32765<br/>Shelter Phone Number: 407-588-2170<br/><br/>Seminole County Sheriff's Office<br/>1151 E 28th St, Sanford, FL 32773<br/>Phone Number: 407-708-7671</p>",
+			"text": "<h1>Seminole</h1><p>Boys Town Central Florida, Inc.<br/>975 Oklahoma St, Oviedo, FL 32765<br/>Shelter Phone Number: 407-588-2170<br/><br/>Seminole County Sheriff's Office<br/>100 Eslinger Way, Sanford, FL 32773<br/>Phone Number: 407-708-7640</p>",
 			"path": "M567.8,246.2 L567.3,243.0 L572.2,236.2 L573.0,239.5 L576.5,240.9 L585.3,241.1 L589.5,246.2 L593.5,245.4 L596.5,241.4 L599.2,242.4 L601.4,247.2 L600.7,249.7 L604.9,255.6 L605.8,261.6 L607.7,264.1 L576.0,264.6 L575.9,261.5 L563.7,261.5 L563.7,253.8 L567.1,251.2 Z"
 		},
 		{
@@ -758,7 +758,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#97B693",
 			"url": "https://jsmaps.io/",
-			"text": "<h1>Alachua</h1><p>CDS Family & Behavioral Health Services, Inc. Interface Central<br/>1400 NW 29 Rd, Gainesville, FL 32605<br/>352-244-0618</p>",
+			"text": "<h1>Alachua</h1><p>CDS Family & Behavioral Health Services, Inc. Interface Central<br/>3456 NE 39th Ave., Gainesville, FL 32609<br/>352-244-0618</p>",
 			"path": "M508.3,147.8 L508.3,153.0 L508.2,173.9 L508.3,177.0 L501.1,177.7 L499.6,179.6 L493.7,178.1 L493.9,172.5 L475.9,172.4 L462.0,172.9 L461.9,166.8 L452.8,166.9 L452.8,163.9 L452.9,152.1 L452.8,135.9 L455.0,135.5 L459.4,131.9 L460.4,127.1 L464.7,124.2 L466.4,123.8 L474.9,126.2 L477.7,130.5 L482.5,130.8 L488.3,134.6 L495.9,134.1 L501.1,135.4 L503.3,141.0 L506.1,141.7 Z"
 		},
 		{
@@ -1297,7 +1297,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#EFD78D",
 			"url": " https://www.fkcs.org/programs/ ",
-			"text": "<h1>SMA Healthcare Inc., Beach House</h1><p>3875 73 High Point Rd, Tavernier, FL 33070<br/>Youth Center Building C, Suite C1<br/>Shelter Phone Number: 305-852-424<br/><a href='https://www.fkcs.org/programs/'target='_blank'>Visit Website</a></p>"
+			"text": "<h1>Florida Kays Children's Shelter</h1><p>3875 73 High Point Rd, Tavernier, FL 33070<br/>Youth Center Building C, Suite C1<br/>Shelter Phone Number: 305-852-424<br/><a href='https://www.fkcs.org/programs/'target='_blank'>Visit Website</a></p>"
 		}
 	]
 }
