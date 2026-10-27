@@ -908,7 +908,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#EFD78D",
 			"url": "https://www.crosswindsyouthservices.org/",
-			"text": "<h1>Crosswinds Youth Services</h1><p>1407 Dixon Blvd, Cocoa, FL 32922e<br/>Shelter Phone Number: 321-452-0800<br/><a href='https://www.crosswindsyouthservices.org/'target='_blank'>Visit Website</a></p>"
+			"text": "<h1>Crosswinds Youth Services</h1><p>1407 Dixon Blvd, Cocoa, FL 32922<br/>Shelter Phone Number: 321-452-0800<br/><a href='https://www.crosswindsyouthservices.org/'target='_blank'>Visit Website</a></p>"
 		},
 		{
 			"name": "Prevention Central",
