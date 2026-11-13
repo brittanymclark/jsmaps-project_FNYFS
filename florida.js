@@ -836,7 +836,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#97B693",
 			"url": "https://jsmaps.io/",
-			"text": "<h1>Palm Beach</h1><p>Children's Home Society, Safe Harbor<br/>3335 Forest Hill Blvd, Palm Springs, FL 33406<br/>Shelter Phone Number: 561-868-4444<br/><br/>Center for Child Counseling, Inc.<br/>8895 N Military Trl #300C, West Palm Beach, FL 33410<br/>Phone Number: 561-244-9499<br/><br/>Urban League of Palm Beach County<br/>1700 Australian Ave, West Palm Beach, FL 33404<br/>Community Counseling Phone Number: 561-833-1461</p>",
+			"text": "<h1>Palm Beach</h1><p>Children's Home Society, Safe Harbor<br/>3335 Forest Hill Blvd, Palm Springs, FL 33406<br/>Shelter Phone Number: 561-868-4444<br/><br/>Center for Child Counseling, Inc.<br/>8895 N Military Trl #300C, West Palm Beach, FL 33410<br/>Phone Number: 561-244-9499<br/><br/>Urban League of Palm Beach County<br/>1700 Australian Ave, West Palm Beach, FL 33404<br/>Community Counseling Phone Number: 561-833-1461<br/><br/>Children's Home Society of Florida, West Palm Beach<br/>Safe Harbor Runaway Center<br/>3335 Forest Hill Boulevard, West Palm Beach, FL 33406<br/><a href='https://chsfl.org/location/greater-palm-beach/'target='_blank'>Visit Website</a><br/>Phone Number: 561-598-4152</p>",
 			"path": "M695.3,436.4 L691.6,440.2 L696.5,443.1 L699.1,453.1 L697.7,457.5 L699.6,463.2 L700.0,476.7 L698.0,480.0 L697.4,494.3 L696.2,504.9 L694.0,504.2 L684.1,504.3 L675.2,501.5 L675.3,503.8 L619.7,504.4 L619.1,476.9 L618.7,438.5 L665.8,438.0 L689.0,437.9 L689.0,436.4 Z"
 		},
 		{
@@ -991,16 +991,6 @@ window.JSMaps.maps.florida = {
 			"text": "<h1>Hillsborough County Children's Services</h1><p>3191 Clay Mangum Ln, Tampa, FL 33618<br/>Shelter Phone Number: 813-264-3807<br/>Community Counseling Phone Number: 813-264-3807<br/><a href='https://hcfl.gov/departments/children'target='_blank'>Visit Website</a></p>"
 		},
 		{
-			"name": "Tampa Housing Authority",
-			"xPos": 467.01,
-			"yPos": 324.77,
-			"color": "#EFD78D",
-			"hoverColor": "#183E6D",
-			"selectedColor": "#EFD78D",
-			"url": " https://thafl.com/ ",
-			"text": "<h1>Tampa Housing Authority</h1><p>5301 W Cypress St, Tampa, FL 33607<br/>Shelter Phone Number: 813-341-9101, ext. 2201<br/><a href='https://thafl.com/'target='_blank'>Visit Website</a></p>"
-		},
-		{
 			"name": "Youth Advocate Program",
 			"xPos": 476.03,
 			"yPos": 323.69,
@@ -1111,16 +1101,6 @@ window.JSMaps.maps.florida = {
 			"text": "<h1>Children's Home Society, Osceola</h1><p>5768 South Semoran Blvd. Orlando, FL 32822<br/>Phone Number: 407-864-5220<br/><a href='https://chsfl.org/locations/treasure-coast/'target='_blank'>Visit Website</a></p>"
 		},
 		{
-			"name": "Thaise Educational & Exposure Tours",
-			"xPos": 569.77,
-			"yPos": 267.17,
-			"color": "#EFD78D",
-			"hoverColor": "#183E6D",
-			"selectedColor": "#EFD78D",
-			"url": " https://thaise.org/ ",
-			"text": "<h1>Thaise Educational & Exposure Tours</h1><p>927 S Goldwyn Ave, Orlando, FL 32805<br/>Shelter Phone Number: 407-674-7911<br/><a href='https://thaise.org/'target='_blank'>Visit Website</a></p>"
-		},
-		{
 			"name": "Orange County Family Counseling Services",
 			"xPos": 575.31,
 			"yPos": 270.02,
@@ -1149,6 +1129,16 @@ window.JSMaps.maps.florida = {
 			"selectedColor": "#EFD78D",
 			"url": " https://ulpbc.org/ ",
 			"text": "<h1>Urban League, Palm Beach County</h1><p>1700 Australian Ave, West Palm Beach, FL 33404<br/>Non Res Phone Number: 561-833-1461<br/><a href='https://ulpbc.org/'target='_blank'>Visit Website</a></p>"
+		},
+		{
+			"name": "Children's Home Society of Florida, West Palm Beach",
+			"xPos": 680.76,
+			"yPos": 463.47,
+			"color": "#EFD78D",
+			"hoverColor": "#183E6D",
+			"selectedColor": "#EFD78D",
+			"url": " https://ulpbc.org/ ",
+			"text": "<h1>Children's Home Society of Florida, West Palm Beach</h1><p>Safe Harbor Runaway Center<br/>3335 Forest Hill Boulevard, West Palm Beach, FL 33406<br/>Phone Number: 561-598-4152<br/><a href='https://chsfl.org/location/greater-palm-beach/'target='_blank'>Visit Website</a></p>"
 		},
 		{
 			"name": "Center for Child Counseling",
@@ -1199,16 +1189,6 @@ window.JSMaps.maps.florida = {
 			"selectedColor": "#EFD78D",
 			"url": " https://thaise.org/ ",
 			"text": "<h1>Thaise Educational & Exposure Tours</h1><p>1111 18th Ave S, St. Petersburg, FL 33705<br/>Shelter Phone Number: 727-821-7951<br/><a href='https://thaise.org/'target='_blank'>Visit Website</a></p>"
-		},
-		{
-			"name": "Bethel Community Foundation",
-			"xPos": 454.13,
-			"yPos": 349.47,
-			"color": "#EFD78D",
-			"hoverColor": "#183E6D",
-			"selectedColor": "#EFD78D",
-			"url": " https://www.bethelcommunity.org/ ",
-			"text": "<h1>Bethel Community Foundation</h1><p>2901 54th Ave S, St. Petersburg, FL 33712<br/>Community Counseling Phone Number: 727-866-2747<br/><a href='https://www.bethelcommunity.org/'target='_blank'>Visit Website</a></p>"
 		},
 		{
 			"name": "Youth and Family Alternatives, GW Harris Runaway and Youth Crisis Center",
