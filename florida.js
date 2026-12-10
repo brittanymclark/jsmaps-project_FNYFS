@@ -576,7 +576,7 @@ window.JSMaps.maps.florida = {
 			"hoverColor": "#183E6D",
 			"selectedColor": "#97B693",
 			"url": "https://jsmaps.io/",
-			"text": "<h1>Polk</h1><p>Youth & Family Advocates, Inc., GW Harris Runaway<br/>1060 US-17, Bartow, FL 33830<br/>Shelter Phone Number: 863-595-0220</p>",
+			"text": "<h1>Polk</h1><p>Youth & Family Advocates, Inc., GW Harris Runaway<br/>1060 US-17, Bartow, FL 33830<br/>Shelter Phone Number: 863-595-0220<br/><br/>Polk County Youth Advocate Program<br/>104 Horizon Ct. Suite 12, Lakeland, FL 33805<br/>Phone Number: 813-712-9695</p>",
 			"path": "M545.4,301.7 L554.7,301.7 L557.9,307.8 L557.9,314.0 L564.2,313.9 L564.3,320.1 L574.5,320.0 L571.2,327.7 L566.5,324.4 L567.7,328.8 L570.8,328.6 L571.8,331.3 L578.2,337.2 L578.8,343.5 L585.6,345.5 L587.7,347.8 L593.6,359.4 L594.0,366.5 L583.9,366.3 L554.4,366.3 L534.4,366.4 L508.3,366.4 L508.1,311.0 L503.5,311.0 L503.5,301.8 L508.2,301.8 L508.2,296.1 L511.0,295.1 L517.3,296.5 L517.3,292.7 L526.7,292.6 L526.7,290.9 L532.9,290.9 L532.9,292.6 L545.4,292.5 L545.4,292.5 Z"
 		},
 		{
@@ -1199,6 +1199,16 @@ window.JSMaps.maps.florida = {
 			"selectedColor": "#EFD78D",
 			"url": " https://yfainc.org/  ",
 			"text": "<h1>Youth and Family Alternatives, GW Harris Runaway and Youth Crisis Center</h1><p>1060 US-17, Bartow, FL 33830<br/>Shelter Phone Number: 863-595-0220<br/><a href='https://yfainc.org/'target='_blank'>Visit Website</a></p>"
+		},
+			{
+			"name": "Polk County Youth Advocate Program",
+			"xPos": 531.94,
+			"yPos": 329.72,
+			"color": "#EFD78D",
+			"hoverColor": "#183E6D",
+			"selectedColor": "#EFD78D",
+			"url": " https://yfainc.org/  ",
+			"text": "<h1>Polk County Youth Advocate Program</h1><p>104 Horizon Ct. Suite 12, Lakeland, FL 33805<br/>Phone Number: 813-712-9695<br/><a href='https://yfainc.org/'target='_blank'>Visit Website</a></p>"
 		},
 		{
 			"name": "CDS Family & Behavioral Health, Interface East",
