@@ -1203,7 +1203,7 @@ window.JSMaps.maps.florida = {
 			{
 			"name": "Polk County Youth Advocate Program",
 			"xPos": 531.94,
-			"yPos": 315.72,
+			"yPos": 335.72,
 			"color": "#EFD78D",
 			"hoverColor": "#183E6D",
 			"selectedColor": "#EFD78D",
